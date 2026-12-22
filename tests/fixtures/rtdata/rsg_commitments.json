@@ -1,0 +1,14 @@
+[
+  {
+    "Commitment": [
+      {
+        "MKT_INT_END_EST": "Synthetic",
+        "COMMIT_REASON": "Synthetic",
+        "TOTAL_ECON_MAX": "Synthetic",
+        "NUM_RESOURCES": "Synthetic"
+      }
+    ],
+    "RefId": "2026-01-01T00:00:00",
+    "MktDay": "Synthetic"
+  }
+]

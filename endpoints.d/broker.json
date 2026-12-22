@@ -1,0 +1,34 @@
+[
+  {
+    "id": "data-broker",
+    "method": "GET",
+    "host": "data_broker",
+    "path": "",
+    "params": [
+      {
+        "name": "messageType",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "returnType",
+        "type": "enum",
+        "default": "json",
+        "values": [
+          "json",
+          "csv",
+          "xml"
+        ]
+      }
+    ],
+    "auth": "none",
+    "cadence": "provider-defined",
+    "output": "JSON Value (legacy feed may return no data)",
+    "terms": "Legacy API availability and terms unconfirmed; feed may be retired.",
+    "family": "broker",
+    "example_params": {
+      "messageType": "getfuelmix",
+      "returnType": "json"
+    }
+  }
+]

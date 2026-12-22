@@ -1,0 +1,130 @@
+{
+ "LMPData": {
+  "RefId": "18-Nov-2026 - Interval 01:10 EST",
+  "FiveMinLMP": {
+   "HourAndMin": "01:10",
+   "PricingNode": [
+    {
+     "name": "NIPS.NIPS",
+     "region": "Midwest",
+     "LMP": "27.09",
+     "MLC": "0.37",
+     "MCC": "11.96",
+     "REGMCP": "0.00",
+     "REGMILEAGEMCP": "0.00",
+     "SPINMCP": "0.00",
+     "SUPPMCP": "0.00",
+     "STRMCP": "0.00",
+     "RCUPMCP": "0.00",
+     "RCDOWNMCP": "0.00"
+    },
+    {
+     "name": "NPPD",
+     "region": "Midwest",
+     "LMP": "-10.52",
+     "MLC": "-1.27",
+     "MCC": "-24.01",
+     "REGMCP": "0.00",
+     "REGMILEAGEMCP": "0.00",
+     "SPINMCP": "0.00",
+     "SUPPMCP": "0.00",
+     "STRMCP": "0.00",
+     "RCUPMCP": "0.00",
+     "RCDOWNMCP": "0.00"
+    },
+    {
+     "name": "ARKANSAS.HUB",
+     "region": "South",
+     "LMP": "-15.86",
+     "MLC": "-0.86",
+     "MCC": "-29.76",
+     "REGMCP": "0.00",
+     "REGMILEAGEMCP": "0.00",
+     "SPINMCP": "0.00",
+     "SUPPMCP": "0.00",
+     "STRMCP": "0.00",
+     "RCUPMCP": "0.00",
+     "RCDOWNMCP": "0.00"
+    }
+   ]
+  },
+  "HourlyIntegratedLMP": {
+   "HourAndMin": "HE 1",
+   "PricingNode": [
+    {
+     "name": "NIPS.NIPS",
+     "region": "Midwest",
+     "LMP": "23.05",
+     "MCC": "6.92",
+     "MLC": "0.41"
+    },
+    {
+     "name": "NPPD",
+     "region": "Midwest",
+     "LMP": "-11.14",
+     "MCC": "-25.45",
+     "MLC": "-1.41"
+    },
+    {
+     "name": "ARKANSAS.HUB",
+     "region": "South",
+     "LMP": "16.95",
+     "MCC": "2.08",
+     "MLC": "-0.84"
+    }
+   ]
+  },
+  "DayAheadExAnteLMP": {
+   "HourAndMin": "HE 2",
+   "PricingNode": [
+    {
+     "name": "NIPS.NIPS",
+     "region": "Midwest",
+     "LMP": "32.42",
+     "MCC": "7.68",
+     "MLC": "0.84"
+    },
+    {
+     "name": "NPPD",
+     "region": "Midwest",
+     "LMP": "-2.89",
+     "MCC": "-24.87",
+     "MLC": "-1.92"
+    },
+    {
+     "name": "ARKANSAS.HUB",
+     "region": "South",
+     "LMP": "19.77",
+     "MCC": "-2.87",
+     "MLC": "-1.26"
+    }
+   ]
+  },
+  "DayAheadExPostLMP": {
+   "HourAndMin": "HE 2",
+   "PricingNode": [
+    {
+     "name": "NIPS.NIPS",
+     "region": "Midwest",
+     "LMP": "32.44",
+     "MCC": "7.67",
+     "MLC": "0.84"
+    },
+    {
+     "name": "NPPD",
+     "region": "Midwest",
+     "LMP": "-2.72",
+     "MCC": "-24.73",
+     "MLC": "-1.92"
+    },
+    {
+     "name": "ARKANSAS.HUB",
+     "region": "South",
+     "LMP": "19.79",
+     "MCC": "-2.87",
+     "MLC": "-1.27"
+    }
+   ]
+  }
+ }
+}

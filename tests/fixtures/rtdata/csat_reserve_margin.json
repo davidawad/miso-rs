@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "intervalEndEst": "Synthetic",
+    "region": "Synthetic",
+    "regReq": null,
+    "spinReq": null,
+    "suppReq": null,
+    "loadForecast": 1,
+    "dispatchMax": 1,
+    "dispatchMaxLtEq4hr": 1,
+    "btm": 1,
+    "nsi": 1,
+    "stranded": 1,
+    "mssgc": 1,
+    "reserveMargin": 1,
+    "ltEq4hrReserveMargin": 1
+  }
+]

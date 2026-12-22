@@ -1,0 +1,19 @@
+{
+ "Forecast": [
+  {
+   "DateTimeEST": "2026-11-18 12:00:00 AM",
+   "HourEndingEST": "1",
+   "Value": "25497.00"
+  },
+  {
+   "DateTimeEST": "2026-11-18 1:00:00 AM",
+   "HourEndingEST": "2",
+   "Value": "25375.00"
+  },
+  {
+   "DateTimeEST": "2026-11-18 2:00:00 AM",
+   "HourEndingEST": "3",
+   "Value": "25253.00"
+  }
+ ]
+}

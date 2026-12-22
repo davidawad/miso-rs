@@ -1,0 +1,23 @@
+[
+  {
+    "RefId": "2026-01-01T00:00:00",
+    "Constraint": [
+      {
+        "REASON": "Synthetic",
+        "BP3": "Synthetic",
+        "PC3": "Synthetic",
+        "BP4": "Synthetic",
+        "PC4": "Synthetic",
+        "Name": "Synthetic",
+        "Period": "Synthetic",
+        "Price": "Synthetic",
+        "OVERRIDE": "Synthetic",
+        "CURVETYPE": "Synthetic",
+        "BP1": "Synthetic",
+        "PC1": "Synthetic",
+        "BP2": "Synthetic",
+        "PC2": "Synthetic"
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "giqueue-projects",
+    "method": "GET",
+    "host": "giqueue",
+    "path": "/api/giqueue/getprojects",
+    "params": [],
+    "auth": "none",
+    "cadence": "on update",
+    "output": "Vec<GiqueueProject> JSON",
+    "terms": "MISO API route; terms for automated reuse not established, review before redistribution.",
+    "family": "giqueue",
+    "example_params": {}
+  }
+]

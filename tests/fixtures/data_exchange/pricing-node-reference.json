@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "node": "ALTW.WELLS1",
+      "nodeType": "Hub",
+      "status": "Active",
+      "product": "pricing-node-reference"
+    }
+  ],
+  "page": {
+    "pageNumber": 1,
+    "pageSize": 1,
+    "totalElements": 1,
+    "totalPages": 1,
+    "lastPage": true
+  }
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "instance": [
+      {
+        "timestamp": "Synthetic",
+        "AECI": "Synthetic",
+        "LGEE": "Synthetic",
+        "MHEB": "Synthetic",
+        "MISO": "Synthetic",
+        "ONT": "Synthetic",
+        "PJM": "Synthetic",
+        "SOCO": "Synthetic",
+        "SPA": "Synthetic",
+        "SWPP": "Synthetic",
+        "TVA": "Synthetic"
+      }
+    ],
+    "RefId": "2026-01-01T00:00:00",
+    "MktDay": null
+  }
+]

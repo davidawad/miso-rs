@@ -1,0 +1,28 @@
+{
+ "instance": [
+  {
+   "ForecastDateTimeEST": "2026-11-18 12:00:00 AM",
+   "ForecastHourEndingEST": "1",
+   "ForecastValue": "25497.00",
+   "ActualDateTimeEST": "2026-11-18 12:00:00 AM",
+   "ActualHourEndingEST": "1",
+   "ActualValue": "22139.58"
+  },
+  {
+   "ForecastDateTimeEST": "2026-11-18 1:00:00 AM",
+   "ForecastHourEndingEST": "2",
+   "ForecastValue": "25375.00",
+   "ActualDateTimeEST": null,
+   "ActualHourEndingEST": null,
+   "ActualValue": null
+  },
+  {
+   "ForecastDateTimeEST": "2026-11-18 2:00:00 AM",
+   "ForecastHourEndingEST": "3",
+   "ForecastValue": "25253.00",
+   "ActualDateTimeEST": null,
+   "ActualHourEndingEST": null,
+   "ActualValue": null
+  }
+ ]
+}

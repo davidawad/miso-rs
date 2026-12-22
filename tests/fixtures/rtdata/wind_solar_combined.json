@@ -1,0 +1,18 @@
+[
+  {
+    "instance": [
+      {
+        "ForecastDateTimeEST": "Synthetic",
+        "ForecastHourEndingEST": "Synthetic",
+        "ForecastWindValue": "Synthetic",
+        "ForecastSolarValue": "Synthetic",
+        "ActualDateTimeEST": "Synthetic",
+        "ActualHourEndingEST": "Synthetic",
+        "ActualWindValue": "Synthetic",
+        "ActualSolarValue": "Synthetic"
+      }
+    ],
+    "RefId": "2026-01-01T00:00:00",
+    "MktDay": "Synthetic"
+  }
+]

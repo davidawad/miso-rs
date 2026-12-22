@@ -1,0 +1,22 @@
+[
+  {
+    "id": 4184,
+    "projectNumber": "J4184",
+    "queueDate": "2026-01-15T00:00:00",
+    "transmissionOwner": "SYNTHETIC TRANSMISSION CO",
+    "county": "Sample County",
+    "state": "IN",
+    "poiName": "Sample Substation",
+    "applicationStatus": "Active",
+    "summerNetMW": 755.0,
+    "winterNetMW": "755.0",
+    "negInService": "2030-06-01T00:00:00",
+    "fuelType": "Solar",
+    "facilityType": "Photovoltaic",
+    "studyCycle": "DPP-2026",
+    "studyGroup": "East (ATC)",
+    "dp1ErisMw": "",
+    "svcType": "NRIS",
+    "vendorNewField": "retained synthetic value"
+  }
+]

@@ -1,0 +1,64 @@
+{
+ "LMPData": {
+  "RefId": "18-Nov-2026 - Interval 01:10 EST",
+  "ExAnteLMP": {
+   "HourAndMin": "01:10",
+   "Hub": [
+    {
+     "name": "ARKANSAS.HUB",
+     "LMP": "-16.36",
+     "loss": "-0.84",
+     "congestion": "-29.89"
+    },
+    {
+     "name": "ILLINOIS.HUB",
+     "LMP": "9.15",
+     "loss": "-0.44",
+     "congestion": "-4.78"
+    },
+    {
+     "name": "INDIANA.HUB",
+     "LMP": "24.27",
+     "loss": "0.83",
+     "congestion": "9.07"
+    },
+    {
+     "name": "LOUISIANA.HUB",
+     "LMP": "12.74",
+     "loss": "0.08",
+     "congestion": "-1.71"
+    },
+    {
+     "name": "MICHIGAN.HUB",
+     "LMP": "25.44",
+     "loss": "0.54",
+     "congestion": "10.53"
+    },
+    {
+     "name": "MINN.HUB",
+     "LMP": "6.48",
+     "loss": "-0.12",
+     "congestion": "-7.77"
+    },
+    {
+     "name": "MS.HUB",
+     "LMP": "20.46",
+     "loss": "0.15",
+     "congestion": "5.94"
+    },
+    {
+     "name": "SWPP",
+     "LMP": "-10.97",
+     "loss": "-1.24",
+     "congestion": "-24.10"
+    },
+    {
+     "name": "TEXAS.HUB",
+     "LMP": "4.02",
+     "loss": "-0.94",
+     "congestion": "-9.41"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "RefId": "2026-01-01T00:00:00",
+    "Interval": [
+      {
+        "instantEST": "Synthetic",
+        "NORTH_SOUTH_LIMIT": "Synthetic",
+        "SOUTH_NORTH_LIMIT": "Synthetic",
+        "RAW_MW": "Synthetic",
+        "UDSFLOW_MW": "Synthetic"
+      }
+    ]
+  }
+]

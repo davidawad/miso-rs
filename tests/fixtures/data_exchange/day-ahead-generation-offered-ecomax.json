@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "product": "day-ahead-generation-offered-ecomax",
+      "interval": "2026-11-16T00:00:00",
+      "region": "MISO",
+      "value": 123.4
+    }
+  ],
+  "page": {
+    "pageNumber": 1,
+    "pageSize": 1,
+    "totalElements": 1,
+    "totalPages": 1,
+    "lastPage": true
+  }
+}

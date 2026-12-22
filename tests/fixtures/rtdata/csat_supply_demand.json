@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "timeEst": "Synthetic",
+    "demand": 1,
+    "committedCapacity": 1,
+    "demandForecast": null,
+    "committedCapacityForecast": null,
+    "availableCapacity": null
+  }
+]

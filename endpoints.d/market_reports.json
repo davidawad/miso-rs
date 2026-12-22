@@ -1,0 +1,36 @@
+[
+  {
+    "id": "market-report",
+    "method": "GET",
+    "host": "reports",
+    "path": "/{file_name}",
+    "params": [
+      {
+        "name": "file_name",
+        "type": "string",
+        "required": true,
+        "description": "Any filename from the Market Reports directory"
+      }
+    ],
+    "auth": "none",
+    "cadence": "daily or report-defined",
+    "output": "bytes (CLI base64 JSON); typed methods parse CSV, XLS, and XLSX into worksheet tables, and preserve other formats as bytes",
+    "formats": {
+      "csv": "typed worksheet table",
+      "xls": "typed worksheet tables",
+      "xlsx": "typed worksheet tables",
+      "other": "raw bytes"
+    },
+    "typed_methods": [
+      "market_report_data(file_name)",
+      "market_report_table(file_name)",
+      "lmp_report(kind, date)"
+    ],
+    "report_inventory": "Every report kind exposed by the Market Reports Navigator and dated archive files; the archive uses dynamic report names rather than one route per report kind.",
+    "terms": "MISO website terms; report archive automated access and redistribution require terms review.",
+    "family": "market_reports",
+    "example_params": {
+      "file_name": "20261116_da_expost_lmp.csv"
+    }
+  }
+]

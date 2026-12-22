@@ -1,0 +1,15 @@
+[
+  {
+    "RefId": "Synthetic",
+    "Days": [
+      {
+        "OutageDate": "Synthetic",
+        "OutageMonthDay": "Synthetic",
+        "Unplanned": 1,
+        "Planned": 1,
+        "Forced": 1,
+        "Derated": 1
+      }
+    ]
+  }
+]

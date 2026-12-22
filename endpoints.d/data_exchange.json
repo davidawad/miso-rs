@@ -1,0 +1,1227 @@
+[
+  {
+    "id": "pricing-day-ahead-expost",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/day-ahead/{date}/lmp-expost",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "Page<LmpRow> JSON",
+    "terms": "Data Exchange account/product terms apply; do not redistribute beyond granted rights.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "pricing-day-ahead-exante",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/day-ahead/{date}/lmp-exante",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "Page<LmpRow> JSON",
+    "terms": "Data Exchange account/product terms apply; do not redistribute beyond granted rights.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "pricing-real-time-exante",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/real-time/{date}/lmp-exante",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "Page<LmpRow> JSON",
+    "terms": "Data Exchange account/product terms apply; do not redistribute beyond granted rights.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "pricing-real-time-expost",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/real-time/{date}/lmp-expost",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "Page<LmpRow> JSON",
+    "terms": "Data Exchange account/product terms apply; do not redistribute beyond granted rights.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "load-realtime-actual",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/demand/actual",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "timeResolution",
+        "type": "string"
+      },
+      {
+        "name": "geoResolution",
+        "type": "string"
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "Page<LoadRow> JSON",
+    "terms": "Data Exchange account/product terms apply; do not redistribute beyond granted rights.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "load-realtime-forecast",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/demand/forecast",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "timeResolution",
+        "type": "string"
+      },
+      {
+        "name": "geoResolution",
+        "type": "string"
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "Page<LoadRow> JSON",
+    "terms": "Data Exchange account/product terms apply; do not redistribute beyond granted rights.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "load-day-ahead-demand",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/day-ahead/{date}/demand",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "timeResolution",
+        "type": "string"
+      },
+      {
+        "name": "geoResolution",
+        "type": "string"
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "Page<LoadRow> JSON",
+    "terms": "Data Exchange account/product terms apply; do not redistribute beyond granted rights.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "load-medium-term-forecast",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/forecast/{date}/load",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "timeResolution",
+        "type": "string"
+      },
+      {
+        "name": "geoResolution",
+        "type": "string"
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "Page<LoadRow> JSON",
+    "terms": "Data Exchange account/product terms apply; do not redistribute beyond granted rights.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "pricing-day-ahead-asm-exante",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/day-ahead/{date}/asm-exante",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "pricing-day-ahead-asm-expost",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/day-ahead/{date}/asm-expost",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "pricing-real-time-asm-exante",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/real-time/{date}/asm-exante",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "pricing-real-time-asm-expost",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/real-time/{date}/asm-expost",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "pricing-realtime-asm-summary",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/real-time/{date}/asm-summary",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "pricing-node-reference",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/pricing/v1/aggregated-pnode",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": false,
+        "description": "Defaults to current operating date"
+      },
+      {
+        "name": "node",
+        "type": "string"
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_API_KEY",
+    "cadence": "daily",
+    "output": "Page<AggregatedPnode> JSON",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "day-ahead-generation-physical",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/day-ahead/{date}/generation/cleared/physical",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "day-ahead-generation-virtual",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/day-ahead/{date}/generation/cleared/virtual",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "day-ahead-generation-fuel-type",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/day-ahead/{date}/generation/fuel-type",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "day-ahead-generation-offered-ecomax",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/day-ahead/{date}/generation/offered/ecomax",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "day-ahead-generation-offered-ecomin",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/day-ahead/{date}/generation/offered/ecomin",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "day-ahead-interchange-net-scheduled",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/day-ahead/{date}/interchange/net-scheduled",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-load-state-estimator",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/demand/load-state-estimator",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-generation-cleared",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/generation/cleared/supply",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-generation-committed-ecomax",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/generation/committed/ecomax",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-generation-fuel-on-margin",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/generation/fuel-on-the-margin",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-generation-fuel-type",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/generation/fuel-type",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-generation-offered-ecomax",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/generation/offered/ecomax",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-interchange-net-actual",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/interchange/net-actual",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-interchange-net-scheduled",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/interchange/net-scheduled",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-binding-constraints",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/binding-constraint",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "realtime-outages",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/real-time/{date}/outage",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "forecast-outages",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/forecast/{date}/outage",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today",
+      "pageNumber": 1
+    }
+  },
+  {
+    "id": "historical-interchange-net-scheduled",
+    "method": "GET",
+    "host": "data_exchange",
+    "path": "/lgi/v1/historical/{date}/interchange/net-scheduled",
+    "params": [
+      {
+        "name": "date",
+        "type": "date",
+        "format": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "name": "pageNumber",
+        "type": "integer",
+        "default": 1
+      },
+      {
+        "name": "pageSize",
+        "type": "integer"
+      },
+      {
+        "name": "interval",
+        "type": "string"
+      },
+      {
+        "name": "region",
+        "type": "string"
+      }
+    ],
+    "auth": "Ocp-Apim-Subscription-Key: MISO_LGI_API_KEY",
+    "cadence": "daily",
+    "output": "JSON Value",
+    "terms": "MISO Data Exchange API terms accepted per subscribed product apply; terms prohibit unauthorized redistribution.",
+    "family": "data_exchange",
+    "example_params": {
+      "date": "today-1d",
+      "pageNumber": 1
+    }
+  }
+]

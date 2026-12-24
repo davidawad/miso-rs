@@ -1,5 +1,7 @@
 //! Contract checks for the generator interconnection queue endpoint family.
 
+#![cfg(feature = "miso-public-web")]
+
 mod common;
 
 use common::fixture;
@@ -44,7 +46,7 @@ async fn live_typed_queue_projects() {
         projects.len(),
         projects.first()
     );
-    assert!(!projects.is_empty());
+    assert_ne!(projects.len(), 0);
     assert!(projects
         .iter()
         .any(|project| project.project_number.is_some()));

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="859" height="268" font-family="Menlo, Monaco, Courier New, monospace" font-size="18">
+<rect width="859" height="268" rx="12" fill="#1e2127"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f56"/><circle cx="52" cy="26" r="7" fill="#ffbd2e"/><circle cx="76" cy="26" r="7" fill="#27c93f"/>
+<text x="28" y="66" fill="#7f848e" xml:space="preserve">$ cargo run -q --example showcase</text>
+<text x="28" y="92" fill="#d7dae0" xml:space="preserve">74 MISO endpoints</text>
+<text x="28" y="118" fill="#d7dae0" xml:space="preserve">family          count  examples</text>
+<text x="28" y="144" fill="#d7dae0" xml:space="preserve">broker              1  data-broker</text>
+<text x="28" y="170" fill="#d7dae0" xml:space="preserve">data_exchange      32  pricing-day-ahead-expost, pricing-day-ahead-exante</text>
+<text x="28" y="196" fill="#d7dae0" xml:space="preserve">giqueue             1  giqueue-projects</text>
+<text x="28" y="222" fill="#d7dae0" xml:space="preserve">market_reports      1  market-report</text>
+<text x="28" y="248" fill="#d7dae0" xml:space="preserve">rtdata             39  ex-ante-lmp, lmp-consolidated-table</text>
+</svg>

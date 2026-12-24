@@ -1,4 +1,10 @@
-# miso
+# miso-rs
+
+Read power prices, load and generation from MISO, the grid operator for much of the central United States, as typed Rust records.
+
+![Endpoint families covered by the client](docs/showcase/showcase.png)
+
+*Real output; more in [docs/showcase.md](docs/showcase.md).*
 
 Async Rust client for [MISO](https://www.misoenergy.org) (Midcontinent Independent System Operator)
 market and real-time data. Typed responses, jittered retry, no global state.
@@ -199,6 +205,10 @@ cargo test -p miso --features miso-public-web -- --ignored --nocapture   # live 
 The live checks hit MISO's website hosts, whose terms bar automated access: run them only on your
 own machine with MISO's permission or at your own risk, and **never in public CI**.
 
+## Related crates
+
+No crate on crates.io covers MISO, the grid operator. Checked on crates.io 2026-12-24.
+
 ## License
 
 Licensed under [GPL-3.0-or-later](LICENSE).
@@ -212,4 +222,4 @@ MISO's website terms (https://www.misoenergy.org/meet-miso/legal-and-privacy/) s
 
 Live tests (`tests/live.rs`, and any live example) are `#[ignore]`d and are for your own machine with your own credentials. **Never run them in public CI**: they hit MISO's website hosts, whose terms bar automated access.
 
-gridapi is an independent, unofficial client library. It is not affiliated with, endorsed by, or sponsored by ERCOT, PJM Interconnection, California ISO, NYISO, ISO New England, MISO, Southwest Power Pool, IESO, AESO, the U.S. Energy Information Administration or Grid Status Inc. All trademarks and names belong to their owners and are used only to identify the services the library talks to. No upstream data is redistributed by this repository; fixtures are synthetic except EIA fixtures, which are U.S. government public-domain data. Users must obtain their own credentials, follow each upstream's terms, and not share credentials.
+miso-rs is an independent, unofficial client library. It is not affiliated with, endorsed by, or sponsored by MISO. All trademarks and names belong to their owners and are used only to identify the service the library talks to. No upstream data is redistributed by this repository; fixtures are synthetic. Users must obtain their own credentials, follow MISO's terms, and not share credentials.

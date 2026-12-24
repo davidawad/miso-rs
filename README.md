@@ -31,7 +31,12 @@ market and real-time data. Typed responses, jittered retry, no global state.
 With no features enabled the crate has no request-making method: pick `miso-dataexchange` (with
 your own key) or, at your own risk, `miso-public-web`.
 
-## Usage
+## Install
+
+```toml
+[dependencies]
+miso = { git = "https://github.com/davidawad/miso-rs", tag = "v0.1.0", features = ["miso-dataexchange"] }
+```
 
 ## Generic endpoint CLI
 
